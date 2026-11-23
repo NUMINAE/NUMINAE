@@ -41,6 +41,14 @@ A made-up Yerevan label with its whole launch: brand, product shots, lookbook, a
 
 **[Drop page](https://numinae.github.io/tufa-drop/)** · **[Mini App demo](https://numinae.github.io/tufa-drop/miniapp/)** · [Code](https://github.com/NUMINAE/tufa-drop)
 
+### Ojakh · a restaurant website in liquid glass
+
+A made-up modern Armenian restaurant in Yerevan, built around a tonir oven. Frosted glass over the restaurant's photography, live-looking tiles (oven temperature, the next lavash, free tables), a scroll story of the fire, a 3D menu you can spin and a different page transition for every page.
+
+<a href="https://numinae.github.io/ojakh-restaurant/"><img src="assets/ojakh.jpg" alt="The Ojakh restaurant site: glass panels over food photography, a scroll story and a 3D dish ring"></a>
+
+**[Live site](https://numinae.github.io/ojakh-restaurant/)** · [Code](https://github.com/NUMINAE/ojakh-restaurant)
+
 ### Telegram bots
 
 <img src="assets/bots.jpg" alt="The store bot confirming a payment, and the salon bot sending a reminder" width="460">
