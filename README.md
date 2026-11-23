@@ -49,6 +49,14 @@ A made-up modern Armenian restaurant in Yerevan, built around a tonir oven. Fros
 
 **[Live site](https://numinae.github.io/ojakh-restaurant/)** · [Code](https://github.com/NUMINAE/ojakh-restaurant)
 
+### Five 10-second ads
+
+Five brands in five industries: a restaurant, a budgeting app, a fitness studio, a game launch and a new residential building. Each one is drawn in code, frame by frame, with its own score, in 16:9 and 9:16.
+
+<a href="https://github.com/NUMINAE/numinae-motion/tree/main/ads"><img src="assets/ads.jpg" alt="Frames from five ads: Ojakh restaurant, the Pulse budgeting app, FORGE strength studio, the Emberfall game and Ararat Terraces"></a>
+
+[Code](https://github.com/NUMINAE/numinae-motion/tree/main/ads)
+
 ### Telegram bots
 
 <img src="assets/bots.jpg" alt="The store bot confirming a payment, and the salon bot sending a reminder" width="460">
