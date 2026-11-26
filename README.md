@@ -57,6 +57,14 @@ Five brands in five industries: a restaurant, a budgeting app, a fitness studio,
 
 [Code](https://github.com/NUMINAE/numinae-motion/tree/main/ads)
 
+### Pulse · the budgeting app from the ad
+
+The app behind the Pulse ad: it reads your card and sorts every spend. Twelve screens in dark and light, built as a prototype you can tap through on a phone, with real gestures, animated charts and sample data that adds up.
+
+<a href="https://numinae.github.io/pulse-app/"><img src="assets/pulse.png" alt="The Pulse app: dashboard, categories and insights screens"></a>
+
+**[Case study](https://numinae.github.io/pulse-app/)** · **[Open the app](https://numinae.github.io/pulse-app/app/)** · [Code](https://github.com/NUMINAE/pulse-app)
+
 ### Telegram bots
 
 <img src="assets/bots.jpg" alt="The store bot confirming a payment, and the salon bot sending a reminder" width="460">
