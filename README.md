@@ -6,14 +6,15 @@
 </p>
 
 <p align="center">
-  Telegram bots, Mini Apps, websites, motion graphics, app design and characters.<br>
-  One-person studio. Everything in writing, no calls needed.
+  Telegram bots, Mini Apps, websites and app design.<br>
+  Commercials, product photography, motion graphics and characters, made with AI.
 </p>
 
 <p align="center">
-  <a href="https://t.me/numinaestudio"><img src="https://img.shields.io/badge/Telegram-@numinaestudio-26A5E4?logo=telegram&logoColor=white" alt="Telegram @numinaestudio"></a>
-  <a href="https://t.me/bynuminae"><img src="https://img.shields.io/badge/Channel-@bynuminae-26A5E4?logo=telegram&logoColor=white" alt="Telegram channel @bynuminae"></a>
-  <a href="https://x.com/numinae"><img src="https://img.shields.io/badge/X-@numinae-000000?logo=x&logoColor=white" alt="X @numinae"></a>
+  <a href="https://numinae.github.io/"><img src="https://img.shields.io/badge/All_links-numinae.github.io-E9E9E7?labelColor=111214" alt="All links: numinae.github.io"></a>
+  <a href="https://t.me/numinaestudio"><img src="https://img.shields.io/badge/Telegram-@NuminaeStudio-26A5E4?logo=telegram&logoColor=white" alt="Telegram @NuminaeStudio"></a>
+  <a href="https://t.me/bynuminae"><img src="https://img.shields.io/badge/Channel-@ByNuminae-26A5E4?logo=telegram&logoColor=white" alt="Telegram channel @ByNuminae"></a>
+  <a href="https://x.com/numinae"><img src="https://img.shields.io/badge/X-@Numinae-000000?logo=x&logoColor=white" alt="X @Numinae"></a>
   <a href="https://instagram.com/numinae.studio"><img src="https://img.shields.io/badge/Instagram-@numinae.studio-E4405F?logo=instagram&logoColor=white" alt="Instagram @numinae.studio"></a>
 </p>
 
@@ -113,6 +114,6 @@ Reels for the work above, cut to the beat in code. Watch them on [Telegram](http
 ---
 
 <p align="center">
-  Tell me what you sell or what you need: <a href="https://t.me/numinaestudio"><b>@numinaestudio</b></a> on Telegram.<br>
-  Everything in writing, no calls needed.
+  Tell me what you sell or what you need: <a href="https://t.me/numinaestudio"><b>@NuminaeStudio</b></a> on Telegram.<br>
+  Every link in one place: <a href="https://numinae.github.io/"><b>numinae.github.io</b></a>
 </p>
