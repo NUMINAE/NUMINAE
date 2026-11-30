@@ -44,25 +44,25 @@ A made-up Yerevan label with its whole launch: brand, product shots, lookbook, a
 
 ### Ojakh · a restaurant website in liquid glass
 
-A made-up modern Armenian restaurant in Yerevan, built around a tonir oven. Frosted glass over the restaurant's photography, live-looking tiles (oven temperature, the next lavash, free tables), a scroll story of the fire, a 3D menu you can spin and a different page transition for every page.
+A made-up modern Armenian restaurant in Yerevan, built around a tonir oven. Frosted glass over the restaurant's photography, a scroll story of the fire and a 3D menu you can spin. You can book a table on a floor plan with the oven in the middle and watch the confirmation text and email arrive. The whole site, booking included, runs in English, Armenian and Russian, with a menu you can filter by allergen and a page for groups and events.
 
-<a href="https://numinae.github.io/ojakh-restaurant/"><img src="assets/ojakh.jpg" alt="The Ojakh restaurant site: glass panels over food photography, a scroll story and a 3D dish ring"></a>
+<a href="https://numinae.github.io/ojakh-restaurant/"><img src="assets/ojakh.jpg" alt="The Ojakh restaurant site: the home page in frosted glass, and the table booking with its floor plan"></a>
 
-**[Live site](https://numinae.github.io/ojakh-restaurant/)** · [Code](https://github.com/NUMINAE/ojakh-restaurant)
+**[Live site](https://numinae.github.io/ojakh-restaurant/)** · **[Groups and events](https://numinae.github.io/ojakh-restaurant/groups.html)** · [Code](https://github.com/NUMINAE/ojakh-restaurant)
 
 ### Five 10-second ads
 
 Five brands in five industries: a restaurant, a budgeting app, a fitness studio, a game launch and a new residential building. Each one is drawn in code, frame by frame, with its own score, in 16:9 and 9:16.
 
-<a href="https://github.com/NUMINAE/numinae-motion/tree/main/ads"><img src="assets/ads.jpg" alt="Frames from five ads: Ojakh restaurant, the Pulse budgeting app, FORGE strength studio, the Emberfall game and Ararat Terraces"></a>
+<img src="assets/ads.jpg" alt="Frames from five ads: Ojakh restaurant, the Pulse budgeting app, FORGE strength studio, the Emberfall game and Ararat Terraces">
 
-[Code](https://github.com/NUMINAE/numinae-motion/tree/main/ads)
+A page to watch all five is on the way.
 
 ### Pulse · the budgeting app from the ad
 
-The app behind the Pulse ad: it reads your card and sorts every spend. Twelve screens in dark and light, built as a prototype you can tap through on a phone, with real gestures, animated charts and sample data that adds up.
+The app behind the Pulse ad: it reads your card and sorts every spend. Fifteen screens in dark and light, built as a prototype you can tap through, with real gestures, animated charts and sample data that adds up. It has a month recap that ends in a receipt, alerts that fire when a spend you add crosses a budget, plain questions answered from your spends, and a sidebar layout on a laptop. What you change is saved on your device.
 
-<a href="https://numinae.github.io/pulse-app/"><img src="assets/pulse.png" alt="The Pulse app: dashboard, categories and insights screens"></a>
+<a href="https://numinae.github.io/pulse-app/"><img src="assets/pulse.png" alt="The Pulse app: the dashboard, the categories ring and the month recap"></a>
 
 **[Case study](https://numinae.github.io/pulse-app/)** · **[Open the app](https://numinae.github.io/pulse-app/app/)** · [Code](https://github.com/NUMINAE/pulse-app)
 
