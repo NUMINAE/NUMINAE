@@ -72,7 +72,7 @@ A made-up token for a network where machines pay each other in USDT, with everyt
 
 <a href="https://numinae.github.io/kelvara-launch-kit/"><img src="assets/kelvara.jpg" alt="The Kelvara landing page with its 3D network hero, and the Kelvara Mini App on a phone"></a>
 
-**[Live site](https://numinae.github.io/kelvara-launch-kit/)** · **[Mini App demo](https://numinae.github.io/kelvara-launch-kit/app/)** · **[Launch ad](https://github.com/NUMINAE/kelvara-launch-kit/blob/main/ad/kelvara-launch-ad-16x9.mp4)** · [Code](https://github.com/NUMINAE/kelvara-launch-kit)
+**[Live site](https://numinae.github.io/kelvara-launch-kit/)** · **[Mini App demo](https://numinae.github.io/kelvara-launch-kit/app/)** · **[Launch film](https://numinae.github.io/kelvara-launch-kit/#film)** · [Code](https://github.com/NUMINAE/kelvara-launch-kit)
 
 ### STAQO · a toy-brick commercial built in code
 
