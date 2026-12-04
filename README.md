@@ -78,9 +78,9 @@ A made-up token for a network where machines pay each other in USDT, with everyt
 
 A made-up toy-brick brand and its 13-second ad. One red brick splits apart in slow motion and 3,500 bricks stream back in to build a miniature city: the grid snapping together from above, a dive down the street, a train looping the turntable, the sun setting behind the skyline and the logo landing on a yellow sky. Every brick, light, camera move and sound is made in code, down to the logo on each stud, in 16:9 and 9:16.
 
-<a href="https://numinae.github.io/build-the-impossible/"><img src="assets/staqo.jpg" alt="The STAQO ad: the brick city at sunset on its turntable, the first red brick, the street grid assembling from above, and the yellow end frame with the STAQO logo"></a>
+<a href="https://numinae.github.io/staqo-commercial/"><img src="assets/staqo.jpg" alt="The STAQO ad: the brick city at sunset on its turntable, the first red brick, the street grid assembling from above, and the yellow end frame with the STAQO logo"></a>
 
-**[Watch the ad](https://numinae.github.io/build-the-impossible/)** · [Code](https://github.com/NUMINAE/build-the-impossible)
+**[Watch the ad](https://numinae.github.io/staqo-commercial/)** · [Code](https://github.com/NUMINAE/staqo-commercial)
 
 ### Telegram bots
 
