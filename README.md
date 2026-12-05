@@ -115,17 +115,23 @@ One brand, six product ads, every label rendered in the image.
 
 <img src="assets/product-ads.jpg" alt="Six product ads for the Numinae brand: lip oils in a claw machine, a perfume, a berry tonic, a fragrance on driftwood, a sun stick and a tonic at golden hour">
 
+**[See all 18 product shots](https://numinae.github.io/product-photography/)**
+
 ### Characters
 
 One character, many scenes, the same face every time.
 
 <img src="assets/characters.jpg" alt="The same character in eight scenes: a campus, a city street, an old town, a bridal look, a brown dress, a window seat, a beach and a sofa">
 
+**[See the character in three styles and ten scenes](https://numinae.github.io/characters/)**
+
 ### Motion
 
-Reels for the work above, cut to the beat in code. Watch them on [Telegram](https://t.me/ByNuminae) and [Instagram](https://instagram.com/numinae.studio).
+Reels for the work above, cut to the beat in code.
 
 <img src="assets/motion.jpg" alt="Frames from five reels">
+
+**[Watch the reels](https://numinae.github.io/motion/)** · also on [Telegram](https://t.me/ByNuminae) and [Instagram](https://instagram.com/numinae.studio)
 
 ---
 
